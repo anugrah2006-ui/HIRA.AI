@@ -1,0 +1,17 @@
+python-dotenv
+edge-tts
+AppOpener
+cohere
+rich
+pygame
+groq
+selenium
+webdriver-manager
+mtranslate
+googlesearch-python
+pywhatkit
+beautifulsoup4
+keyboard
+requests
+Pillow
+google-genai
